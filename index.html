@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alex Kessidis – olympier och VM-medaljör på väg mot LA 2028</title>
+<meta name="description" content="Alex Bjurberg Kessidis: olympier, dubbel VM-medaljör i grekisk-romersk brottning, 97 kg, och deltagare i Physical 100 Sverige på Netflix. Bli partner på vägen till Los Angeles 2028.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alex Kessidis – på väg mot Los Angeles 2028">
+<meta property="og:description" content="Olympier, dubbel VM-medaljör och deltagare i Physical 100 Sverige. Bli partner på vägen till LA 2028.">
+<meta property="og:image" content="assets/img/hero.jpg">
+<meta name="theme-color" content="#081230">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23081230'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial,sans-serif' font-size='34' font-weight='900' text-anchor='middle' fill='%23e2a72e'%3EAK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: full-bleed bands alternating navy (stage) and cream (paper), one gold accent; athlete brand from the pitch deck. Single committed look. */
+:root{
+  --navy:#081230; --navy-2:#0e1b45; --navy-3:#1c2b5c; /* v6: #0f1b3d #17264f #22335f */
+  --gold:#e2a72e; --gold-ink:#8a5a00; /* v6: #f0b83a */
+  --paper:#f3efe6; --paper-2:#e8e2d4;
+  --ink:#081230; --ink-soft:#4a5370; --on-navy:#f3efe6; --on-navy-soft:#b9c0d6;
+  --display:"Oswald","Arial Narrow",Impact,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--navy)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:1.1;letter-spacing:.005em;text-wrap:balance;margin:0}
+h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:700}
+h3{font-size:1.35rem;font-weight:600}
+p{margin:0}
+.eyebrow{font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+.navy .eyebrow{color:var(--gold)}
+.wrap>.eyebrow{margin-bottom:12px}
+.lede{font-size:1.125rem;max-width:62ch;color:var(--ink-soft)}
+.navy .lede{color:var(--on-navy-soft)}
+section{padding-block:clamp(56px,9vw,112px)}
+.navy{background:var(--navy);color:var(--on-navy)}
+.paper2{background:var(--paper-2)}
+.stack{display:flex;flex-direction:column;gap:20px}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-weight:600;font-size:1rem;padding:.8em 1.4em;border:2px solid var(--gold);background:var(--gold);color:var(--navy);text-decoration:none;cursor:pointer;border-radius:2px}
+.btn.ghost{background:transparent;color:inherit}
+.btn:hover{filter:brightness(1.05)}
+/* language */
+body.en [lang="sv"]{display:none!important}
+body:not(.en) [lang="en"]{display:none!important}
+
+
+/* nav */
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);color:var(--on-navy);border-bottom:1px solid var(--navy-3)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-family:var(--display);font-weight:700;font-size:1.25rem;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--gold);font-weight:700}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;font-size:.875rem;font-weight:500;color:var(--on-navy-soft)}
+.nav ul a:hover{color:var(--on-navy)}
+.lang{display:flex;border:1px solid var(--navy-3);border-radius:2px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--on-navy-soft);font:600 .75rem var(--body);letter-spacing:.08em;padding:6px 9px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--navy)}
+.nav .btn{padding:.5em 1em;font-size:.875rem}
+.menu-btn{display:none;background:none;border:1px solid var(--navy-3);color:var(--on-navy);font:600 .75rem var(--body);padding:7px 10px;letter-spacing:.08em;cursor:pointer}
+@media (max-width:940px){
+  .nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--navy-3)}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:12px 0;font-size:1rem}
+  .menu-btn{display:block;margin-left:auto}
+  .nav .btn{display:none}
+}
+
+/* hero */
+.hero{background:var(--navy);color:var(--on-navy);padding:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;align-items:stretch;min-height:560px}
+.hero-text{display:flex;flex-direction:column;justify-content:center;gap:22px;padding-block:64px;min-width:0;position:relative;z-index:1}
+.hero h1{font-size:clamp(3.2rem,9vw,6.6rem);font-weight:700}
+.hero h1 span{display:block}
+.hero .lede{color:var(--on-navy-soft)}
+.hero h1 .gold{color:var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--navy-3);padding:5px 10px;color:var(--on-navy)}
+.tags span.hot{border-color:var(--gold);color:var(--gold)}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-img{position:relative;min-width:0;margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)))}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 20%}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(8,18,48,0) 35%)}
+.countdown{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--navy-3);padding-top:18px}
+.countdown div{display:flex;flex-direction:column}
+.countdown strong{font-family:var(--display);font-size:2rem;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1}
+.countdown small{font-size:.75rem;color:var(--on-navy-soft);letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:800px){
+  .hero .wrap{grid-template-columns:1fr;min-height:0}
+  .hero-img{order:-1;height:380px;margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)))}
+  .hero-img::after{background:linear-gradient(0deg,var(--navy) 0%,rgba(8,18,48,0) 45%)}
+  .hero-text{padding-block:8px 48px}
+}
+
+/* numbers strip */
+.strip{background:var(--gold);color:var(--navy);padding-block:28px}
+.strip .wrap{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.strip div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.strip strong{font-family:var(--display);font-size:clamp(2rem,4vw,2.8rem);line-height:1;font-weight:700}
+.strip span{font-size:.8125rem;font-weight:500;line-height:1.35}
+@media (max-width:800px){.strip .wrap{grid-template-columns:repeat(2,1fr);gap:20px}}
+
+/* split blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.split>*{min-width:0}
+.split.rev .media{order:2}
+.media img{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:cover}
+.media figcaption{font-size:.75rem;color:var(--ink-soft);margin-top:8px}
+.navy .media figcaption{color:var(--on-navy-soft)}
+@media (max-width:800px){.split{grid-template-columns:1fr}.split.rev .media{order:0}}
+
+/* p100 */
+.p100 .media{position:relative}
+.p100 .media{display:flex;flex-direction:column;align-items:center;gap:8px}
+.p100 .media img{aspect-ratio:auto;object-fit:contain;max-width:420px;margin-inline:auto}
+.points{display:grid;gap:10px;margin-top:8px}
+.points div{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;background:var(--navy-2);padding:14px 16px;border-left:3px solid var(--gold)}
+.points b{font-family:var(--display);color:var(--gold);font-size:1.1rem;line-height:1.3}
+.points p{color:var(--on-navy);font-size:.9375rem}
+.quote{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.15;border-left:4px solid var(--gold);padding-left:18px}
+
+/* timeline */
+.medals{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.medal{background:var(--navy);color:var(--on-navy);padding:22px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.medal .kind{font-family:var(--display);font-size:1.6rem;text-transform:uppercase;line-height:1}
+.medal.silver .kind{color:#d5dae6}
+.medal.bronze .kind{color:#e2a46a}
+.medal.olympic .kind{color:var(--gold)}
+.medal .ev{font-weight:600}
+.medal .where{font-size:.8125rem;color:var(--on-navy-soft)}
+@media (max-width:900px){.medals{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:460px){.medals{grid-template-columns:1fr}}
+.results{margin-top:40px;border-top:2px solid var(--ink)}
+.results .yr{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #cfc7b4}
+.results .yr>b{font-family:var(--display);font-size:1.5rem;line-height:1.1}
+.results ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.results li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.results li>span:nth-child(n+3){font-weight:600;font-variant-numeric:tabular-nums}
+.results li.hl>span:nth-child(n+3){background:var(--navy);color:var(--gold);padding:0 8px}
+.results li.new>span:nth-child(-n+2)::after{content:" NY";font-size:.6875rem;font-weight:700;letter-spacing:.08em;color:var(--gold-ink);margin-left:6px}
+body.en .results li.new span:first-child::after{content:" NEW"}
+details.more{margin-top:12px}
+details.more summary{cursor:pointer;font-weight:600;padding:10px 0;list-style:none}
+details.more summary::before{content:"+ "}
+details.more[open] summary::before{content:"– "}
+
+/* character */
+.character{background:var(--navy);color:var(--on-navy)}
+.character h2{font-size:clamp(2.6rem,8vw,5.4rem)}
+.character .lede{color:var(--on-navy-soft)}
+.character h2{color:var(--on-navy)}
+
+/* road */
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:2px solid var(--gold)}
+.road>div{padding:20px 18px 0 0;position:relative;min-width:0}
+.road>div::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;background:var(--navy);border:2px solid var(--gold);border-radius:50%}
+.road>div.end::before{background:var(--gold)}
+.road b{display:block;font-family:var(--display);font-size:1.4rem;color:var(--gold);margin-top:6px}
+.road p{font-size:.9375rem;color:var(--on-navy-soft)}
+@media (max-width:800px){.road{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--gold);gap:24px;padding-left:20px}.road>div{padding:0}.road>div::before{left:-29px;top:6px}}
+
+/* partner */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.why div{border-top:3px solid var(--navy);padding-top:14px;min-width:0}
+.why h3{font-size:1.15rem;margin-bottom:6px}
+.why p{font-size:.9375rem;color:var(--ink-soft)}
+@media (max-width:900px){.why{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:460px){.why{grid-template-columns:1fr}}
+.reach{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#cfc7b4;margin-top:44px;border:1px solid #cfc7b4}
+.reach div{background:var(--paper);padding:20px;min-width:0}
+.reach strong{display:block;font-family:var(--display);font-size:2rem;line-height:1.1}
+.reach span{font-size:.8125rem;color:var(--ink-soft)}
+@media (max-width:800px){.reach{grid-template-columns:repeat(2,1fr)}}
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;align-items:stretch}
+.pkg{background:#fffdf8;border:1px solid #d9d1bf;padding:26px 22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.pkg.main{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.pkg .tier{font-family:var(--display);font-size:1.6rem;text-transform:uppercase}
+.pkg .price{font-size:.875rem;color:var(--ink-soft)}
+.pkg.main .price{color:var(--on-navy-soft)}
+.pkg ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:.9375rem;flex:1}
+.pkg li{padding-left:22px;position:relative}
+.pkg li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:var(--gold)}
+.pkg .plus{font-size:.8125rem;font-weight:600;color:var(--gold-ink);letter-spacing:.06em;text-transform:uppercase}
+.pkg.main .plus{color:var(--gold)}
+@media (max-width:860px){.pkgs{grid-template-columns:1fr}}
+.forms{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.forms span{border:1px solid var(--ink);padding:6px 12px;font-size:.875rem;font-weight:500}
+.logos{display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center;margin-top:18px}
+.logos span{font-family:var(--display);font-size:1.5rem;text-transform:uppercase;color:var(--ink-soft);letter-spacing:.04em}
+
+/* media */
+.press{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.press span{background:var(--navy-2);padding:8px 14px;font-weight:600;font-size:.875rem}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+
+.banner{width:100%;display:block;aspect-ratio:21/8;object-fit:cover;margin-top:32px;max-width:100%}
+@media (max-width:700px){.banner{aspect-ratio:3/2}}
+.varfor-top{display:grid;grid-template-columns:1.4fr .6fr;gap:clamp(24px,5vw,64px);align-items:center}
+.varfor-top>*{min-width:0}
+.varfor-top img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 12%;display:block}
+@media (max-width:800px){.varfor-top{grid-template-columns:1fr}.varfor-top img{max-width:420px}}
+.mailcard{background:var(--navy);padding:clamp(24px,4vw,36px);display:flex;flex-direction:column;gap:16px;border-top:4px solid var(--gold)}
+.mail-addr{font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--on-navy);word-break:break-word;user-select:all}
+.mailcard .btn{justify-content:center;text-align:center}
+.mail-alt{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mail-alt .btn{font-size:.875rem;padding:.7em .8em;color:var(--on-navy)}
+@media (max-width:460px){.mail-alt{grid-template-columns:1fr}}
+.mail-note{font-size:.8125rem;color:var(--on-navy-soft)}
+.dot{display:block;width:12px;height:12px;background:var(--gold);margin-top:.45em}
+.value .dot{margin-top:0}
+.points div{grid-template-columns:12px 1fr}
+.points .dot{margin-top:.5em}
+.road.vert{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--gold);gap:22px;padding-left:20px;margin-top:20px}
+.road.vert>div{padding:0}
+.road.vert>div::before{left:-29px;top:6px}
+.press-more{margin-top:20px}
+.press-more summary{color:var(--gold)}
+.slogan{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.4rem,3.2vw,2.2rem);line-height:1.15;color:var(--gold);margin-top:18px;text-wrap:balance}
+/* instagram */
+.ig-head{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-end;justify-content:space-between}
+.ig-head>*{min-width:0}
+.ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:32px}
+.ig-grid a{display:block;aspect-ratio:1;overflow:hidden;max-width:100%}
+.ig-grid img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform .3s}
+.ig-grid a:hover img{transform:scale(1.04)}
+@media (max-width:800px){.ig-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,72px)}
+.contact-grid>*{min-width:0}
+@media (max-width:800px){.contact-grid{grid-template-columns:1fr}}
+.steps{display:grid;gap:14px;margin-top:8px}
+.steps div{display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:baseline}
+.steps b{font-family:var(--display);font-size:1.6rem;color:var(--gold)}
+.cinfo{display:grid;gap:12px;margin-top:28px}
+.cinfo div{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.cinfo small{display:block;width:100%;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.cinfo span{font-size:1.125rem;font-weight:600;user-select:all}
+.copy{background:none;border:1px solid var(--navy-3);color:var(--on-navy-soft);font:500 .75rem var(--body);padding:4px 8px;cursor:pointer}
+form{display:grid;gap:14px;background:var(--navy-2);padding:24px}
+label{display:grid;gap:6px;font-size:.8125rem;font-weight:600;color:var(--on-navy-soft)}
+input,select,textarea{font:inherit;font-size:1rem;padding:10px 12px;border:1px solid var(--navy-3);background:var(--navy);color:var(--on-navy);border-radius:2px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.ok{color:var(--gold);font-weight:600}
+footer{background:#0a1430;color:var(--on-navy-soft);font-size:.8125rem;padding-block:28px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+</style>
+<style>
+.presslist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin-top:36px}
+.presslist>div{min-width:0}
+.presslist h3{font-size:1.1rem;color:var(--gold);margin:22px 0 8px}
+.presslist ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.presslist li{display:grid;grid-template-columns:170px 1fr;gap:12px;font-size:.9375rem;border-bottom:1px solid var(--navy-3);padding-bottom:8px}
+.presslist li b{font-weight:600;color:var(--on-navy)}
+.presslist li a{color:inherit;text-decoration:underline;text-decoration-color:var(--navy-3);text-underline-offset:3px}
+.presslist li a:hover{color:var(--on-navy);text-decoration-color:var(--gold)}
+.video-frame{position:relative;aspect-ratio:16/9;margin-top:28px;background:#000;border-left:3px solid var(--gold)}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.presslist li span{color:var(--on-navy-soft)}
+@media (max-width:800px){.presslist{grid-template-columns:1fr}.presslist li{grid-template-columns:1fr;gap:2px}}
+.video{display:flex;align-items:center;gap:16px;background:var(--navy-2);padding:18px;margin-top:28px;text-decoration:none;border-left:3px solid var(--gold)}
+.video .play{flex:none;width:52px;height:52px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
+.video .play::after{content:"";border-left:16px solid var(--navy);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.video div{min-width:0}
+.video small{display:block;color:var(--on-navy-soft);font-size:.8125rem}
+.endorse{background:var(--navy-2);color:var(--on-navy);padding:clamp(28px,5vw,48px);display:grid;gap:14px;margin-top:40px;border-left:4px solid var(--gold)}
+.endorse blockquote{margin:0;font-family:var(--display);text-transform:uppercase;font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.12}
+.endorse p{color:var(--on-navy-soft);max-width:62ch}
+.endorse cite{font-style:normal;font-size:.875rem;color:var(--gold);font-weight:600}
+.seen{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center;margin-top:18px;padding-block:18px;border-block:1px solid var(--navy-3)}
+.seen span{font-family:var(--display);font-size:1.35rem;text-transform:uppercase;letter-spacing:.03em;color:var(--on-navy-soft)}
+.value{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.value>div{background:#fffdf8;border:1px solid #d9d1bf;padding:24px 20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.value b{font-family:var(--display);font-size:2.4rem;line-height:1;color:var(--gold-ink)}
+.value h3{font-size:1.2rem}
+.value p{font-size:.9375rem;color:var(--ink-soft)}
+@media (max-width:900px){.value{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.value{grid-template-columns:1fr}}
+.ways{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--navy-3);margin-top:40px;border:1px solid var(--navy-3)}
+.ways>div{background:var(--navy);padding:24px 20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.ways>div.lead{background:var(--gold);color:var(--navy)}
+.ways h3{font-size:1.25rem}
+.ways p{font-size:.9375rem;color:var(--on-navy-soft)}
+.ways>div.lead p{color:var(--navy)}
+@media (max-width:900px){.ways{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.ways{grid-template-columns:1fr}}
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.process>div{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;min-width:0}
+.process b{font-family:var(--display);font-size:2.2rem;color:var(--gold);line-height:1}
+.process p{color:var(--on-navy-soft);font-size:.9375rem}
+.process h3{font-size:1.1rem;margin-bottom:4px}
+@media (max-width:800px){.process{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(3rem,8vw,6rem)}
+.hero .kicker{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--on-navy);letter-spacing:.02em;line-height:1.2}
+.hero .kicker em{font-style:normal;color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Alex <b>Kessidis</b></a>
+    <ul id="menu">
+      <li><a href="#varfor"><span lang="sv">Varför Alex</span><span lang="en">Why Alex</span></a></li>
+      <li><a href="#aktuellt">Physical 100</a></li>
+      <li><a href="#om"><span lang="sv">Om Alex</span><span lang="en">About Alex</span></a></li>
+      <li><a href="#meriter"><span lang="sv">Meriter</span><span lang="en">Results</span></a></li>
+      <li><a href="#partner"><span lang="sv">Partnerskap</span><span lang="en">Partnership</span></a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="#kontakt"><span lang="sv">Kontakt</span><span lang="en">Contact</span></a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Språk / Language">
+      <button type="button" id="lang-sv" aria-pressed="true">SV</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn" href="#kontakt"><span lang="sv">Boka ett möte</span><span lang="en">Book a meeting</span></a>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu">MENY</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="tags">
+        <span lang="sv">Olympier</span><span lang="en">Olympian</span>
+        <span lang="sv">Dubbel VM-medaljör</span><span lang="en">Two-time World medallist</span>
+        <span>Physical 100 · Netflix</span>
+      </div>
+      <h1><span>Alex</span><span>Bjurberg</span><span class="gold">Kessidis</span></h1>
+      <p class="kicker" lang="sv">Nästa stopp: <em>Los Angeles 2028</em>. Följ med som partner.</p>
+      <p class="kicker" lang="en">Next stop: <em>Los Angeles 2028</em>. Come along as a partner.</p>
+      <div class="ctas">
+        <a class="btn" href="#kontakt"><span lang="sv">Boka ett möte om partnerskap</span><span lang="en">Book a partnership meeting</span></a>
+        <a class="btn ghost" href="#varfor"><span lang="sv">Varför Alex?</span><span lang="en">Why Alex?</span></a>
+      </div>
+      <div class="countdown" aria-live="polite">
+        <div><strong id="cd-days">–</strong><small lang="sv">dagar till OS i Los Angeles</small><small lang="en">days to the LA Olympics</small></div>
+        <div><strong>2027</strong><small lang="sv">Physical 100 på Netflix</small><small lang="en">Physical 100 on Netflix</small></div>
+      </div>
+    </div>
+    <div class="hero-img"><img src="assets/img/hero.jpg" alt="Alex Kessidis sitter på brottningsmattan" width="835" height="1100"></div>
+  </div>
+</section>
+
+
+<section id="varfor">
+  <div class="wrap">
+   <div class="varfor-top">
+    <div>
+    <p class="eyebrow" lang="sv">Varför Alex</p><p class="eyebrow" lang="en">Why Alex</p>
+    <h2 lang="sv">Ett varumärke byggt på prestation</h2>
+    <h2 lang="en">A brand built on performance</h2>
+    <p class="lede" style="margin-top:16px" lang="sv">De kommande två åren är Alex synligare än någonsin, i tv-soffor världen över och på väg mot OS. Ett partnerskap nu ger er hela resan, inte bara målgången.</p>
+    <p class="lede" style="margin-top:16px" lang="en">Over the next two years Alex will be more visible than ever, on screens worldwide and on the road to the Olympics. Partnering now gives you the whole journey, not just the finish line.</p>
+    </div>
+    <img src="assets/img/portrait.jpg" alt="Porträtt av Alex Kessidis i landslagsdräkt" width="800" height="1200">
+   </div>
+    <div class="value">
+      <div><i class="dot" aria-hidden="true"></i><h3 lang="sv">Bevisad världsklass</h3><h3 lang="en">Proven world class</h3><p lang="sv">Olympier, två VM-medaljer och topp 5 i världen i snart tio år. Ni förknippas med resultat.</p><p lang="en">Olympian, two World medals and world top 5 for almost ten years. You are associated with results.</p></div>
+      <div><i class="dot" aria-hidden="true"></i><h3 lang="sv">Netflix-synlighet</h3><h3 lang="en">Netflix exposure</h3><p lang="sv">En av 100 i Physical 100 Sverige, med global premiär 2027. Ny publik långt utanför brottningen.</p><p lang="en">One of 100 in Physical 100 Sweden, with a global premiere in 2027. A new audience far beyond wrestling.</p></div>
+      <div><i class="dot" aria-hidden="true"></i><h3 lang="sv">En äkta berättelse</h3><h3 lang="en">A real story</h3><p lang="sv">Tre generationer brottning, från farfars klubb i Rinkeby 1975 till världens största arenor.</p><p lang="en">Three generations of wrestling, from grandfather's club in Rinkeby in 1975 to the world's biggest arenas.</p></div>
+      <div><i class="dot" aria-hidden="true"></i><h3 lang="sv">Värderingar som håller</h3><h3 lang="en">Values that last</h3><p lang="sv">Disciplin, mod och ödmjukhet. Lätt att stå bakom för kunder, medarbetare och ledning.</p><p lang="en">Discipline, courage and humility. Easy to stand behind for customers, staff and leadership.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="navy p100" id="aktuellt">
+  <div class="wrap split">
+    <figure class="media" style="margin:0">
+      <img src="assets/img/p100.jpg" alt="Alex Bjurberg Kessidis, Physical 100 Sverige" width="880" height="1100">
+      <figcaption lang="sv">Bild: Netflix / Physical 100 Sverige.</figcaption>
+      <figcaption lang="en">Image: Netflix / Physical 100 Sweden.</figcaption>
+    </figure>
+    <div class="stack">
+      <p class="eyebrow" lang="sv">Aktuellt</p><p class="eyebrow" lang="en">News</p>
+      <h2 lang="sv">Med i Physical 100 Sverige</h2>
+      <h2 lang="en">In Physical 100 Sweden</h2>
+      <p class="lede" lang="sv">Alex är en av 100 deltagare i Netflix svenska Physical 100, där några av landets starkaste människor möts i grenar som prövar styrka, uthållighet och mod. Brodern Leon är också med.</p>
+      <p class="lede" lang="en">Alex is one of 100 contestants in Netflix's Physical 100 Sweden, where some of the country's strongest people face challenges that test strength, endurance and courage. His brother Leon is in it too.</p>
+      <div class="points">
+        <div><i class="dot" aria-hidden="true"></i><p lang="sv">Global premiär på Netflix 2027</p><p lang="en">Global premiere on Netflix 2027</p></div>
+        <div><i class="dot" aria-hidden="true"></i><p lang="sv">Störst intresse kring premiären. Partners som är på plats innan dess får ut mest.</p><p lang="en">Attention peaks around the premiere. Partners on board before then get the most out of it.</p></div>
+      </div>
+      <div><a class="btn" href="#kontakt"><span lang="sv">Prata med oss före premiären</span><span lang="en">Talk to us before the premiere</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="navy" id="la-2028" style="background:var(--navy-2)">
+  <div class="wrap split rev">
+    <figure class="media" style="margin:0">
+      <img src="assets/img/sweden.jpg" alt="Alex Kessidis i landslagsdräkten SWEDEN på mästerskap" width="880" height="1100" style="object-position:50% 20%">
+    </figure>
+    <div class="stack">
+    <p class="eyebrow" lang="sv">Resan</p><p class="eyebrow" lang="en">The journey</p>
+    <h2 lang="sv">Vägen till Los Angeles 2028</h2>
+    <h2 lang="en">The road to Los Angeles 2028</h2>
+    <p class="lede" lang="sv">Drömmen är EM-, VM- och OS-guld. Alex ingår i Sveriges Olympiska Kommittés Topp- och Talangprogram, uttagen tack vare toppresultat på internationella mästerskap.</p>
+    <p class="lede" lang="en">The dream is European, World and Olympic gold. Alex is part of the Swedish Olympic Committee's Top and Talent Program, selected thanks to top results at international championships.</p>
+    <div class="road vert">
+      <div><span class="eyebrow">2026</span><b lang="sv">VM-5:a</b><b lang="en">5th at Worlds</b><p lang="sv">Tillbaka bland världens fem bästa, i Astana.</p><p lang="en">Back among the world's top five, in Astana.</p></div>
+      <div><span class="eyebrow">2027</span><b>Physical 100</b><p lang="sv">Global premiär på Netflix.</p><p lang="en">Global premiere on Netflix.</p></div>
+      <div><span class="eyebrow">2027–2028</span><b lang="sv">OS-kval</b><b lang="en">Qualifying</b><p lang="sv">Mästerskap och kvaltävlingar om OS-platsen.</p><p lang="en">Championships and qualifiers for the Olympic spot.</p></div>
+      <div class="end"><span class="eyebrow" lang="sv">Juli 2028</span><span class="eyebrow" lang="en">July 2028</span><b>LA 2028</b><p lang="sv">Olympiska spelen. Målet är medalj.</p><p lang="en">The Olympic Games. The goal is a medal.</p></div>
+    </div>
+  </div>
+  </div>
+</section>
+<section class="paper2" id="om">
+  <div class="wrap split">
+    <figure class="media" style="margin:0">
+      <img src="assets/img/grandpa.jpg" alt="Alex som barn med farfar Laokratis i brottningshallen, 2003" width="764" height="1100">
+      <figcaption lang="sv">Farfar Laokratis och Alex, 2003.</figcaption>
+      <figcaption lang="en">Grandfather Laokratis and Alex, 2003.</figcaption>
+    </figure>
+    <div class="stack">
+      <p class="eyebrow" lang="sv">Om Alex</p><p class="eyebrow" lang="en">About Alex</p>
+      <h2 lang="sv">Brottning, en del av Alex DNA</h2>
+      <h2 lang="en">Wrestling is in Alex's DNA</h2>
+      <p lang="sv">Brottningen i familjen Kessidis sträcker sig över tre generationer. 1975 startade farfar Laokratis Kessidis Rinkeby Brottningsklubb, och han tävlade på elitnivå tills han var 44. Pappa och farbror följde med honom till mattan som barn, och Alex klev upp på mattan första gången som fyraåring. Brodern Leon är också aktiv elitbrottare, i en annan viktklass. Nu vill Alex inspirera yngre brottare, precis som farfar, pappa och farbror inspirerade honom.</p>
+      <p lang="en">Wrestling in the Kessidis family spans three generations. In 1975 grandfather Laokratis Kessidis founded Rinkeby Wrestling Club, and he competed at elite level until he was 44. Alex's father and uncle followed him to the mat as children, and Alex stepped onto it for the first time at four. His brother Leon is also an active elite wrestler, in another weight class. Now Alex wants to inspire younger wrestlers, just as his grandfather, father and uncle inspired him.</p>
+      <h3 style="margin-top:8px">Road to the Olympics</h3>
+      <p lang="sv">Brottning är en individuell sport, men Alex hade aldrig nått toppen utan klubben, lagkamraterna, tränarna, familjen och vännerna. Han är målmedveten, disciplinerad och bestämd, och medaljresan har gjort honom både tryggare och ödmjukare. Han vann U23-EM 2017, har legat topp 5 på världsrankingen sedan dess och har blivit svensk mästare sju gånger. Brottningen kommer först.</p>
+      <p lang="en">Wrestling is an individual sport, but Alex would never have reached the top without his club, teammates, coaches, family and friends. He is goal-driven, disciplined and determined, and the medal journey has made him both more confident and more humble. He won the U23 European Championships in 2017, has been in the world top 5 since, and is a seven-time Swedish champion. Wrestling comes first.</p>
+      <figure class="media" style="margin:8px 0 0">
+        <img src="assets/img/trainthrow.jpg" alt="Alex kastar en lagkamrat på landslagsträning" width="1080" height="650" style="aspect-ratio:1080/650">
+        <figcaption>Foto: Petter Arvidson / Bildbyrån</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="character">
+  <div class="wrap split rev">
+    <figure class="media" style="margin:0">
+      <img src="assets/img/exhausted.jpg" alt="Alex ligger utmattad på brottningsmattan efter träning" width="1080" height="620" style="aspect-ratio:1080/620;object-position:50% 50%">
+      <figcaption>Foto: Johanna Lundberg / Bildbyrån</figcaption>
+    </figure>
+    <div class="stack">
+      <p class="eyebrow" style="color:var(--gold)" lang="sv">Karaktären</p><p class="eyebrow" style="color:var(--gold)" lang="en">Character</p>
+      <h2 lang="sv">Disciplin.<br>Uthållighet.<br>Resa sig.</h2>
+      <h2 lang="en">Discipline.<br>Endurance.<br>Get back up.</h2>
+      <p class="lede" lang="sv">Bakom resultaten finns år av uppoffringar, skador och motgångar. Missade kval och missade medaljer. Alex fortsätter ändå, och det är just det som gör honom till en förebild som håller över tid.</p>
+      <p class="lede" lang="en">Behind the results are years of sacrifice, injuries and setbacks. Missed qualifications and missed medals. Alex keeps going, and that is exactly what makes him a role model that lasts.</p>
+    </div>
+  </div>
+</section>
+
+<section id="meriter">
+  <div class="wrap">
+    <p class="eyebrow" lang="sv">Meriter</p><p class="eyebrow" lang="en">Accomplishments</p>
+    <h2 lang="sv">Prestationer</h2>
+    <h2 lang="en">Achievements</h2>
+    <img class="banner" src="assets/img/score.jpg" alt="Alex Kessidis vid resultattavlan, grekisk-romersk 97 kg" style="object-position:50% 0%;aspect-ratio:1.94/1">
+    <div class="medals">
+      <div class="medal bronze"><span class="kind" lang="sv">Brons</span><span class="kind" lang="en">Bronze</span><span class="ev" lang="sv">VM 2022</span><span class="ev" lang="en">Worlds 2022</span><span class="where" lang="sv">Belgrad, Serbien</span><span class="where" lang="en">Belgrade, Serbia</span></div>
+      <div class="medal bronze"><span class="kind" lang="sv">Brons</span><span class="kind" lang="en">Bronze</span><span class="ev" lang="sv">EM 2020</span><span class="ev" lang="en">Europeans 2020</span><span class="where" lang="sv">Rom, Italien</span><span class="where" lang="en">Rome, Italy</span></div>
+      <div class="medal silver"><span class="kind">Silver</span><span class="ev" lang="sv">VM 2019</span><span class="ev" lang="en">Worlds 2019</span><span class="where" lang="sv">Nur-Sultan, Kazakstan</span><span class="where" lang="en">Nur-Sultan, Kazakhstan</span></div>
+      <div class="medal bronze"><span class="kind" lang="sv">Brons</span><span class="kind" lang="en">Bronze</span><span class="ev" lang="sv">Europeiska spelen 2019</span><span class="ev" lang="en">European Games 2019</span><span class="where" lang="sv">Minsk, Belarus</span><span class="where" lang="en">Minsk, Belarus</span></div>
+    </div>
+
+    <div class="results">
+      <div class="yr"><b>2026</b><ul>
+        <li class="new"><span lang="sv">VM, Astana, Kazakstan</span><span lang="en">World Championships, Astana, Kazakhstan</span><span lang="sv">5:a</span><span lang="en">5th</span></li>
+        <li class="new"><span lang="sv">Physical 100 Sverige (Netflix)</span><span lang="en">Physical 100 Sweden (Netflix)</span><span lang="sv">Deltagare</span><span lang="en">Contestant</span></li>
+      </ul></div>
+      <div class="yr"><b>2025</b><ul><li><span lang="sv">EM, Bukarest, Rumänien</span><span lang="en">European Championships, Bucharest, Romania</span><span lang="sv">5:a</span><span lang="en">5th</span></li></ul></div>
+      <div class="yr"><b>2023</b><ul>
+        <li><span lang="sv">VM, Belgrad, Serbien</span><span lang="en">World Championships, Belgrade, Serbia</span><span lang="sv">7:a</span><span lang="en">7th</span></li>
+        <li><span lang="sv">EM, Zagreb, Kroatien</span><span lang="en">European Championships, Zagreb, Croatia</span><span lang="sv">10:a</span><span lang="en">10th</span></li>
+      </ul></div>
+      <div class="yr"><b>2022</b><ul>
+        <li class="hl"><span lang="sv">VM, Belgrad, Serbien</span><span lang="en">World Championships, Belgrade, Serbia</span><span lang="sv">Brons</span><span lang="en">Bronze</span></li>
+        <li><span lang="sv">World Cup All Star Team, Baku, Azerbajdzjan</span><span lang="en">World Cup All Star Team, Baku, Azerbaijan</span><span lang="sv">Brons</span><span lang="en">Bronze</span></li>
+      </ul></div>
+      <div class="yr"><b>2021</b><ul>
+        <li class="hl"><span lang="sv">OS, Tokyo, Japan</span><span lang="en">Olympic Games, Tokyo, Japan</span><span lang="sv">Olympier</span><span lang="en">Olympian</span></li>
+        <li><span lang="sv">VM, Oslo, Norge</span><span lang="en">World Championships, Oslo, Norway</span><span lang="sv">5:a</span><span lang="en">5th</span></li>
+      </ul></div>
+      <div class="yr"><b>2020</b><ul><li class="hl"><span lang="sv">EM, Rom, Italien</span><span lang="en">European Championships, Rome, Italy</span><span lang="sv">Brons</span><span lang="en">Bronze</span></li></ul></div>
+      <div class="yr"><b>2019</b><ul>
+        <li class="hl"><span lang="sv">VM, Nur-Sultan, Kazakstan</span><span lang="en">World Championships, Nur-Sultan, Kazakhstan</span><span>Silver</span></li>
+        <li class="hl"><span lang="sv">Europeiska spelen, Minsk, Belarus</span><span lang="en">European Games, Minsk, Belarus</span><span lang="sv">Brons</span><span lang="en">Bronze</span></li>
+      </ul></div>
+      <details class="more">
+        <summary><span lang="sv">Visa 2016–2018</span><span lang="en">Show 2016–2018</span></summary>
+        <div class="yr"><b>2018</b><ul>
+          <li><span lang="sv">VM, Budapest, Ungern</span><span lang="en">World Championships, Budapest, Hungary</span><span lang="sv">5:a</span><span lang="en">5th</span></li>
+          <li><span lang="sv">EM, Kaspijsk, Ryssland</span><span lang="en">European Championships, Kaspiysk, Russia</span><span lang="sv">5:a</span><span lang="en">5th</span></li>
+        </ul></div>
+        <div class="yr"><b>2017</b><ul>
+          <li class="hl"><span lang="sv">U23-EM, Szombathely, Ungern</span><span lang="en">U23 European Championships, Szombathely, Hungary</span><span lang="sv">Guld</span><span lang="en">Gold</span></li>
+          <li><span lang="sv">U23-VM, Bydgoszcz, Polen</span><span lang="en">U23 World Championships, Bydgoszcz, Poland</span><span lang="sv">5:a</span><span lang="en">5th</span></li>
+          <li><span lang="sv">VM, Paris, Frankrike</span><span lang="en">World Championships, Paris, France</span><span lang="sv">9:a</span><span lang="en">9th</span></li>
+        </ul></div>
+        <div class="yr"><b>2016</b><ul>
+          <li><span lang="sv">U23-EM, Ruse, Bulgarien</span><span lang="en">U23 European Championships, Ruse, Bulgaria</span><span>Silver</span></li>
+          <li><span lang="sv">VM, Budapest, Ungern</span><span lang="en">World Championships, Budapest, Hungary</span><span lang="sv">11:a</span><span lang="en">11th</span></li>
+        </ul></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="paper2" id="publiken">
+  <div class="wrap split">
+    <figure class="media" style="margin:0">
+      <img src="assets/img/arena.jpg" alt="Alex tar emot VM-bronset 2022 på Strawberry Arena" width="900" height="998">
+      <figcaption>Foto: Jonathan Näckstrand / Bildbyrån</figcaption>
+    </figure>
+    <div class="stack">
+      <p class="eyebrow" lang="sv">Engagemang</p><p class="eyebrow" lang="en">Engagement</p>
+      <h2 lang="sv">När prestation möter publiken</h2>
+      <h2 lang="en">Where performance meets the crowd</h2>
+      <p class="lede" lang="sv">VM-bronset från 2022 kom i efterhand, när en tidigare motståndare diskvalificerats. Alex tog emot medaljen inför ett fullsatt derby på Strawberry Arena.</p>
+      <p class="lede" lang="en">The 2022 World bronze came afterwards, when a former opponent was disqualified. Alex received the medal in front of a sold-out derby crowd at Strawberry Arena.</p>
+      <p class="quote" lang="sv">Resan engagerar långt utanför brottningsmattan.</p>
+      <p class="quote" lang="en">The journey engages people far beyond the wrestling mat.</p>
+    </div>
+  </div>
+</section>
+
+<section class="navy" id="partner">
+  <div class="wrap">
+    <p class="eyebrow" lang="sv">Partnerskap</p><p class="eyebrow" lang="en">Partnership</p>
+    <h2 lang="sv">Bli en del av Team Kessidis</h2>
+    <h2 lang="en">Become part of Team Kessidis</h2>
+    <p class="slogan" lang="sv">Prestation. Disciplin. Trovärdighet. Långsiktighet.</p>
+    <p class="slogan" lang="en">Performance. Discipline. Credibility. Commitment.</p>
+    <p class="lede" style="margin-top:12px" lang="sv">Följ med hela vägen till Los Angeles 2028.</p>
+    <p class="lede" style="margin-top:12px" lang="en">Come along all the way to Los Angeles 2028.</p>
+    <div class="ways">
+      <div><h3 lang="sv">Ambassadörskap</h3><h3 lang="en">Ambassadorship</h3><p lang="sv">Alex som ansikte för ert varumärke hela vägen till LA 2028.</p><p lang="en">Alex as the face of your brand all the way to LA 2028.</p></div>
+      <div><h3 lang="sv">Kampanj och innehåll</h3><h3 lang="en">Campaigns and content</h3><p lang="sv">Gemensamma kampanjer och innehåll från träning och tävling för era kanaler.</p><p lang="en">Joint campaigns and content from training and competition for your channels.</p></div>
+      <div><h3 lang="sv">Event och medverkan</h3><h3 lang="en">Events and appearances</h3><p lang="sv">Intervjuer, poddar och medverkan på era event.</p><p lang="en">Interviews, podcasts and appearances at your events.</p></div>
+      <div><h3 lang="sv">Employer branding</h3><h3 lang="en">Employer branding</h3><p lang="sv">Träningspass och kickoffs med Alex som stärker er kultur och ert arbetsgivarvarumärke.</p><p lang="en">Training sessions and kick-offs with Alex that strengthen your culture and employer brand.</p></div>
+    </div>
+    <div class="process">
+      <div><b>1</b><div><h3 lang="sv">Boka ett möte</h3><h3 lang="en">Book a meeting</h3></div></div>
+      <div><b>2</b><div><h3 lang="sv">Vi lyssnar</h3><h3 lang="en">We listen</h3></div></div>
+      <div><b>3</b><div><h3 lang="sv">Ett skräddarsytt förslag</h3><h3 lang="en">A tailored proposal</h3></div></div>
+    </div>
+    <div style="margin-top:44px;border-top:1px solid var(--navy-3);padding-top:24px">
+      <p class="eyebrow" lang="sv">Tidigare samarbeten</p><p class="eyebrow" lang="en">Past partners</p>
+      <div class="logos"><span style="color:var(--on-navy)">Uniqlo</span><span style="color:var(--on-navy)">Stadium</span><span style="color:var(--on-navy)">Nüo</span><span style="color:var(--on-navy)">Björn Axén</span></div>
+      <p style="font-size:.875rem;color:var(--on-navy-soft);margin-top:10px" lang="sv">Bland annat officiell ambassadör och ansikte för Uniqlo i Sverige inför OS i Tokyo.</p>
+      <p style="font-size:.875rem;color:var(--on-navy-soft);margin-top:10px" lang="en">Including official ambassador and face of Uniqlo in Sweden ahead of the Tokyo Olympics.</p>
+    </div>
+    <div style="margin-top:36px"><a class="btn" href="#kontakt"><span lang="sv">Boka ett möte</span><span lang="en">Book a meeting</span></a></div>
+  </div>
+</section>
+
+<section class="paper2" id="instagram">
+  <div class="wrap">
+    <div class="ig-head">
+      <div class="stack" style="gap:10px">
+        <p class="eyebrow">Instagram</p>
+        <h2 lang="sv">Följ resan varje dag</h2>
+        <h2 lang="en">Follow the journey every day</h2>
+        <p class="lede" lang="sv">Träning, tävling och vardag på vägen mot LA 2028. Mer finns på @alexkessidis.</p>
+        <p class="lede" lang="en">Training, competition and everyday life on the road to LA 2028. More on @alexkessidis.</p>
+      </div>
+      <a class="btn" href="https://www.instagram.com/alexkessidis/" target="_blank" rel="noopener"><span lang="sv">Följ @alexkessidis</span><span lang="en">Follow @alexkessidis</span></a>
+    </div>
+    <div class="ig-grid">
+      <a href="https://www.instagram.com/alexkessidis/" target="_blank" rel="noopener"><img src="assets/img/sweden.jpg" alt="Alex i landslagsdräkt" loading="lazy"></a>
+      <a href="https://www.instagram.com/alexkessidis/" target="_blank" rel="noopener"><img src="assets/img/training.jpg" alt="Alex på träning" loading="lazy"></a>
+      <a href="https://www.instagram.com/alexkessidis/" target="_blank" rel="noopener"><img src="assets/img/arena.jpg" alt="Alex tar emot VM-bronset" loading="lazy"></a>
+      <a href="https://www.instagram.com/alexkessidis/" target="_blank" rel="noopener"><img src="assets/img/sitting.jpg" alt="Alex på brottningsmattan" loading="lazy"></a>
+      <a href="https://www.instagram.com/alexkessidis/" target="_blank" rel="noopener"><img src="assets/img/loss.jpg" alt="Alex efter en match" loading="lazy"></a>
+      <a href="https://www.instagram.com/alexkessidis/" target="_blank" rel="noopener"><img src="assets/img/p100.jpg" alt="Alex i Physical 100 Sverige" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<section class="navy" id="media">
+  <div class="wrap">
+    <p class="eyebrow">Media</p>
+    <h2 lang="sv">I media</h2>
+    <h2 lang="en">In the media</h2>
+    <div class="seen" aria-label="Synts i"><span>SVT</span><span>Aftonbladet</span><span>Dagens Nyheter</span><span>Expressen</span><span>Sveriges Radio</span><span>SvD</span><span>Sveriges Olympiska Kommitté</span><span>United World Wrestling</span></div>
+    <a class="video" id="video" data-yt="Rj5NY2W9teM" href="https://www.youtube.com/watch?v=Rj5NY2W9teM" target="_blank" rel="noopener">
+      <span class="play" aria-hidden="true"></span>
+      <div><strong lang="sv">VM-uppdatering 2022: medaljen fyra år senare</strong><strong lang="en">Worlds 2022 update: the medal, four years later</strong><small lang="sv">Klicka för att spela videon (YouTube).</small><small lang="en">Click to play the video (YouTube).</small></div>
+    </a>
+    <div class="presslist" style="grid-template-columns:1fr">
+      <div>
+        <h3>2026</h3>
+        <ul>
+          <li><b>Brottningsförbundet</b><span lang="sv"><a href="https://via.tt.se/pressmeddelande/4614920/alex-kessidis-brottas-om-vm-brons?lang=sv" target="_blank" rel="noopener">Alex Kessidis brottas om VM-brons (VM 2026, Astana)</a></span><span lang="en"><a href="https://via.tt.se/pressmeddelande/4614920/alex-kessidis-brottas-om-vm-brons?lang=sv" target="_blank" rel="noopener">Alex Kessidis wrestles for World bronze (Worlds 2026, Astana)</a></span></li>
+          <li><b>Netflix</b><span lang="sv"><a href="https://about.netflix.com/en/news/meet-the-100-contestants-of-physical-100-sweden" target="_blank" rel="noopener">Möt de 100 deltagarna i Physical 100 Sverige (maj 2026)</a></span><span lang="en"><a href="https://about.netflix.com/en/news/meet-the-100-contestants-of-physical-100-sweden" target="_blank" rel="noopener">Meet the 100 contestants of Physical 100 Sweden (May 2026)</a></span></li>
+        </ul>
+      </div>
+    </div>
+    <details class="more press-more">
+      <summary><span lang="sv">Visa alla artiklar och intervjuer</span><span lang="en">Show all articles and interviews</span></summary>
+    <div class="presslist">
+      <div>
+        <h3>2024</h3>
+        <ul>
+          <li><b>SVT</b><span lang="sv"><a href="https://www.svt.se/sport/brottning/brottaren-alex-kessidis-om-viktbytet-blev-for-kravande-for-kroppen-och-psyket" target="_blank" rel="noopener">Bytet av viktklass: "Blev för krävande för kroppen och psyket"</a></span><span lang="en"><a href="https://www.svt.se/sport/brottning/brottaren-alex-kessidis-om-viktbytet-blev-for-kravande-for-kroppen-och-psyket" target="_blank" rel="noopener">The weight class change (Swedish)</a></span></li>
+          <li><b>SVT</b><span lang="sv"><a href="https://www.svt.se/sport/kampsport/alex-kessidis-vidare-till-em-bronsmatch" target="_blank" rel="noopener">EM 2024: klar för bronsmatch</a></span><span lang="en"><a href="https://www.svt.se/sport/kampsport/alex-kessidis-vidare-till-em-bronsmatch" target="_blank" rel="noopener">Europeans 2024: into the bronze match</a></span></li>
+          <li><b>Aftonbladet</b><span lang="sv"><a href="https://www.aftonbladet.se/sportbladet/a/wAlkqL/alex-kessidis-ar-svenskt-guldhopp-i-os-i-paris-brottning" target="_blank" rel="noopener">"Att inte ta guld är som att komma sist"</a></span><span lang="en"><a href="https://www.aftonbladet.se/sportbladet/a/wAlkqL/alex-kessidis-ar-svenskt-guldhopp-i-os-i-paris-brottning" target="_blank" rel="noopener">"Not winning gold is like finishing last"</a></span></li>
+        </ul>
+        <h3>2022–2023</h3>
+        <ul>
+          <li><b>Aftonbladet</b><span lang="sv"><a href="https://www.aftonbladet.se/senastenytt/ttsport/sport/a/oE65LK/svensken-far-vm-medalj-fyra-ar-senare" target="_blank" rel="noopener">Svensken får VM-medalj, fyra år senare</a></span><span lang="en"><a href="https://www.aftonbladet.se/senastenytt/ttsport/sport/a/oE65LK/svensken-far-vm-medalj-fyra-ar-senare" target="_blank" rel="noopener">The Swede gets his World medal, four years later</a></span></li>
+          <li><b>Aftonbladet</b><span lang="sv"><a href="https://www.aftonbladet.se/senastenytt/ttsport/sport/a/Q7ov9A/kessidis-till-bronsmatch-i-vm" target="_blank" rel="noopener">VM 2022: klar för bronsmatch</a></span><span lang="en"><a href="https://www.aftonbladet.se/senastenytt/ttsport/sport/a/Q7ov9A/kessidis-till-bronsmatch-i-vm" target="_blank" rel="noopener">Worlds 2022: into the bronze match</a></span></li>
+          <li><b>DN</b><span lang="sv"><a href="https://www.dn.se/sport/brottnings-vm-over-for-kessidis-med-dubbla-misslyckanden/" target="_blank" rel="noopener">VM 2023</a></span><span lang="en"><a href="https://www.dn.se/sport/brottnings-vm-over-for-kessidis-med-dubbla-misslyckanden/" target="_blank" rel="noopener">Worlds 2023</a></span></li>
+        </ul>
+        <h3 lang="sv">Podd och intervjuer</h3><h3 lang="en">Podcast and interviews</h3>
+        <ul>
+          <li><b>Sveriges Radio</b><span><a href="https://sverigesradio.se/avsnitt/1513507" target="_blank" rel="noopener">Så tränar idrottsstjärnorna</a></span></li>
+          <li><b>United World Wrestling</b><span><a href="https://www.youtube.com/watch?v=b9BT6WP5YQc" target="_blank" rel="noopener">Olympian Alex Kessidis (English)</a></span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 lang="sv">OS Tokyo 2021</h3><h3 lang="en">Tokyo 2021 Olympics</h3>
+        <ul>
+          <li><b>Aftonbladet</b><span lang="sv"><a href="https://www.aftonbladet.se/sportbladet/a/w8B9w4/aikaren-alex-kessidis-ska-hamta-hem-guldet" target="_blank" rel="noopener">"Ska hämta hem guldet"</a></span><span lang="en"><a href="https://www.aftonbladet.se/sportbladet/a/w8B9w4/aikaren-alex-kessidis-ska-hamta-hem-guldet" target="_blank" rel="noopener">"Going to bring home the gold"</a></span></li>
+          <li><b>DN</b><span lang="sv"><a href="https://www.dn.se/familj/jag-har-bara-atit-sovit-och-tranat/" target="_blank" rel="noopener">"Jag har bara ätit, sovit och tränat"</a></span><span lang="en"><a href="https://www.dn.se/familj/jag-har-bara-atit-sovit-och-tranat/" target="_blank" rel="noopener">"I have only eaten, slept and trained"</a></span></li>
+          <li><b>SOK</b><span lang="sv"><a href="https://sok.se/pressmeddelanden/2019-11-20-sveriges-forsta-os-uttagning-till-tokyo-2020.html" target="_blank" rel="noopener">Första OS-kvalet klart</a></span><span lang="en"><a href="https://sok.se/pressmeddelanden/2019-11-20-sveriges-forsta-os-uttagning-till-tokyo-2020.html" target="_blank" rel="noopener">First Olympic qualification secured</a></span></li>
+        </ul>
+        <h3>2019–2020</h3>
+        <ul>
+          <li><b>SVT Sport</b><span lang="sv"><a href="https://www.svt.se/sport/brottning/brottning-final" target="_blank" rel="noopener">VM-silver 2019</a></span><span lang="en"><a href="https://www.svt.se/sport/brottning/brottning-final" target="_blank" rel="noopener">World silver 2019</a></span></li>
+          <li><b>Expressen</b><span lang="sv"><a href="https://www.expressen.se/sport/em-brons-till-alex-kessidis/" target="_blank" rel="noopener">EM-brons 2020</a></span><span lang="en"><a href="https://www.expressen.se/sport/em-brons-till-alex-kessidis/" target="_blank" rel="noopener">European bronze 2020</a></span></li>
+          <li><b>SOK</b><span lang="sv"><a href="https://sok.se/pressmeddelanden/2019-06-29-brons-till-alex-bjurberg-kessidis.html" target="_blank" rel="noopener">Brons på Europeiska spelen 2019</a></span><span lang="en"><a href="https://sok.se/pressmeddelanden/2019-06-29-brons-till-alex-bjurberg-kessidis.html" target="_blank" rel="noopener">Bronze at the 2019 European Games</a></span></li>
+          <li><b>DN 2017</b><span lang="sv"><a href="https://www.dn.se/sport/brottarbroderna-laddar-for-vm-for-olika-lander/" target="_blank" rel="noopener">Reportage om brottarbröderna Alex och Leon</a></span><span lang="en"><a href="https://www.dn.se/sport/brottarbroderna-laddar-for-vm-for-olika-lander/" target="_blank" rel="noopener">Feature on the wrestling brothers Alex and Leon</a></span></li>
+        </ul>
+      </div>
+    </div>
+    <p style="font-size:.8125rem;color:var(--on-navy-soft);margin-top:20px" lang="sv">Ett urval. Klicka på en rad för att läsa artikeln eller lyssna.</p>
+    <p style="font-size:.8125rem;color:var(--on-navy-soft);margin-top:20px" lang="en">A selection. Click a row to read or listen. Most articles are in Swedish.</p>
+    </details>
+    <div class="endorse">
+      <blockquote lang="sv">"Alex är redan en världsbrottare."</blockquote>
+      <blockquote lang="en">"Alex is already a world-class wrestler."</blockquote>
+      <p lang="sv">En av Sveriges hetaste idrottare, med en orädd och naturlig vinnarinstinkt.</p>
+      <p lang="en">One of Sweden's hottest athletes, with a fearless, natural winning instinct.</p>
+      <cite lang="sv">Zakarias Tallroth, landslags- och sportchef, Svenska Brottningsförbundet</cite>
+      <cite lang="en">Zakarias Tallroth, national team and sports director, Swedish Wrestling Federation</cite>
+    </div>
+  </div>
+</section>
+
+<section class="navy" id="kontakt" style="background:var(--navy-2)">
+  <div class="wrap contact-grid">
+    <div class="stack" style="gap:16px">
+      <p class="eyebrow" lang="sv">Kontakt</p><p class="eyebrow" lang="en">Contact</p>
+      <h2 lang="sv">Låt oss tillsammans fira EM-, VM- och OS-guld</h2>
+      <h2 lang="en">Let's celebrate European, World and Olympic gold together</h2>
+      <p class="lede" lang="sv">Mejla några rader om er och vad ni vill uppnå, så hör vi av oss för att boka ett möte.</p>
+      <p class="lede" lang="en">Email a few lines about your company and what you want to achieve, and we will get in touch to set up a meeting.</p>
+      <div class="cinfo">
+        <div><small>Instagram</small><span>@alexkessidis</span></div>
+      </div>
+    </div>
+    <div class="mailcard" style="align-self:start">
+      <p class="eyebrow" lang="sv">Skicka ett mejl</p><p class="eyebrow" lang="en">Send an email</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><span class="mail-addr" id="mail">info@alexkessidis.se</span><button class="copy" type="button" data-copy="mail"><span lang="sv">Kopiera</span><span lang="en">Copy</span></button></div>
+      <a class="btn" lang="sv" href="mailto:info@alexkessidis.se?subject=M%C3%B6te%20om%20partnerskap%20%E2%80%93%20Alex%20Kessidis&amp;body=Hej%20Alex%21%0A%0AF%C3%B6retag%3A%0ARoll%3A%0AVad%20vi%20vill%20prata%20om%3A%0A%0AV%C3%A4nliga%20h%C3%A4lsningar%0A">Mejla för att boka ett möte</a>
+      <a class="btn" lang="en" href="mailto:info@alexkessidis.se?subject=Partnership%20meeting%20%E2%80%93%20Alex%20Kessidis&amp;body=Hi%20Alex%2C%0A%0ACompany%3A%0ARole%3A%0AWhat%20we%20would%20like%20to%20discuss%3A%0A%0ABest%20regards%0A">Email to book a meeting</a>
+      <p class="mail-note" lang="sv">Knappen öppnar ett färdigt mejl i ditt e-postprogram. Fungerar det inte, kopiera adressen ovan.</p>
+      <p class="mail-note" lang="en">The button opens a ready-made email in your mail app. If nothing happens, copy the address above.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Alex Bjurberg Kessidis</span>
+    <span>
+      <a href="https://www.instagram.com/alexkessidis/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://www.facebook.com/alexkessidis1/" target="_blank" rel="noopener">Facebook</a>
+    </span>
+    <span lang="sv">Foto: Bildbyrån m.fl.</span><span lang="en">Photos: Bildbyrån et al.</span>
+    <span>alexkessidis.se</span>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.body, sv=document.getElementById('lang-sv'), en=document.getElementById('lang-en');
+  function setLang(l){
+    b.classList.toggle('en',l==='en');
+    document.documentElement.lang=l;
+    sv.setAttribute('aria-pressed',l==='sv'); en.setAttribute('aria-pressed',l==='en');
+    document.getElementById('menu-btn').textContent=l==='en'?'MENU':'MENY';
+    try{localStorage.setItem('ak-lang',l)}catch(e){}
+  }
+  sv.onclick=function(){setLang('sv')}; en.onclick=function(){setLang('en')};
+  var saved=null; try{saved=localStorage.getItem('ak-lang')}catch(e){}
+  setLang(saved==='en'?'en':'sv');
+
+  var mb=document.getElementById('menu-btn'), menu=document.getElementById('menu');
+  mb.onclick=function(){var o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+  menu.addEventListener('click',function(e){if(e.target.closest('a')){menu.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+
+  // LA 2028 opening ceremony: 14 July 2028 (Pacific time)
+  var target=Date.UTC(2028,6,14,19,0,0);
+  var d=Math.max(0,Math.ceil((target-Date.now())/86400000));
+  document.getElementById('cd-days').textContent=d.toLocaleString('sv-SE');
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var el=document.getElementById(btn.dataset.copy), txt=el.textContent;
+      function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){btn.style.color='var(--gold)'},sel)}else sel();
+    });
+  });
+  var v=document.getElementById('video');
+  if(v){v.addEventListener('click',function(e){
+    e.preventDefault();
+    var f=document.createElement('div');f.className='video-frame';
+    f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0" title="Alex Kessidis, VM 2022" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    v.replaceWith(f);
+  });}
+})();
+</script>
+</body>
+</html>
